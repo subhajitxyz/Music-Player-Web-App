@@ -2,6 +2,9 @@
 
 A responsive and interactive web-based music player built with **HTML**, **CSS**, and **JavaScript**. This project demonstrates how to use the HTML5 `<audio>` element to create a playlist-enabled music player with essential controls like play, pause, seek, and volume adjustment.
 
+
+<img width="1536" height="1024" alt="Music app images" src="https://github.com/user-attachments/assets/e5a08332-9615-4092-8302-48c4df2d9303" />
+
 ---
 
 ## 📌 Features
